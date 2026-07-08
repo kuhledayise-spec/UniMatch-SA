@@ -1,156 +1,146 @@
+
 # 🎓 UniMatch SA
 
-**Helping South African learners find the right university, programme and career path.**
+**Helping South African students find the right university with confidence.**
 
-UniMatch SA is a modern web application that helps South African matric learners discover universities, calculate their APS score, explore degree programmes, compare institutions, and receive AI-powered guidance when planning their future.
+UniMatch SA is a modern web platform designed to simplify the university application journey for South African students. Instead of visiting multiple university websites, students can calculate their APS, discover universities they qualify for, explore qualifications, compare institutions, and access official application links—all from one platform.
 
----
-
-## 🌐 Live Demo
-
-**https://unimatchsa.lovable.app**
+🌍 **Live Website:** https://unimatchsa.co.za
 
 ---
 
-# 📖 Project Overview
+## 📖 Project Overview
 
-Choosing a university can be overwhelming.
+Choosing the right university can be overwhelming. Every university has different admission requirements, APS calculations, faculties, and application procedures.
 
-Students often have to visit multiple university websites just to compare APS requirements, available programmes and admission information.
-
-UniMatch SA brings everything together in one platform, making university planning simple, fast and accessible.
-
-The goal is to become South Africa's most comprehensive university and career guidance platform.
+UniMatch SA brings this information together into one easy-to-use platform, helping students make informed decisions about their future.
 
 ---
 
-# ✨ Features
+## ✨ Features
 
-### 🎓 University Directory
-
-* Browse South African public universities
-* View university profiles
-* Explore faculties and campuses
-
-### 🧮 APS Calculator
-
-* Calculate Admission Point Score (APS)
-* Supports South African matric subjects
-* Instant score calculation
-
-### 📚 Programme Explorer
-
-* Browse university programmes
-* View APS requirements
-* Programme duration
-* Faculty information
-
-### 💼 Career Explorer
-
-* Discover careers linked to university degrees
-* Explore possible career pathways
-
-### ⚖️ University Comparison
-
-Compare universities based on:
-
-* APS requirements
-* Faculties
-* Programmes
-* Duration
-
-### 🤖 AI Assistant
-
-Students can ask questions such as:
-
-* What can I study with my APS?
-* Which university suits me?
-* Which degree leads to software engineering?
-* Compare universities for Computer Science.
+* 🎓 University Explorer
+* 📊 APS Calculator
+* 🔍 Qualification Explorer
+* 🏫 Faculty & Programme Explorer
+* 🤖 AI Assistant
+* 📷 Subject Scanner
+* ❤️ Save Favourite Universities
+* 🔐 Student Login & Registration
+* 🔗 Official University Application Links
+* 📱 Responsive Design (Desktop & Mobile)
 
 ---
 
-# 🚀 Built With
+## 🏛 Current University Database
 
-* Lovable
-* React
-* TypeScript
-* Tailwind CSS
-* Vite
-* AI-assisted development with ChatGPT
+The platform currently includes multiple South African public universities, with the goal of expanding to all **26 public universities**.
 
----
+Examples include:
 
-# 📱 Current Version
-
-## Version 1.0 (MVP)
-
-Current features include:
-
-* University directory
-* APS Calculator
-* Programme Explorer
-* Career Explorer
-* AI Assistant interface
-* Responsive mobile design
-* Modern UI
+* Cape Peninsula University of Technology (CPUT)
+* Stellenbosch University
+* University of South Africa (UNISA)
+* Walter Sisulu University (WSU)
+* University of Fort Hare (UFH)
+* North-West University (NWU)
+* Rhodes University
+* and more.
 
 ---
 
-# 🛣️ Roadmap
+## 🛠 Technologies Used
 
-## Version 2
-
-* Complete database of all South African public universities
-* Additional matric subjects
-* Programme filtering
-* Search functionality
-* Student accounts
-* Saved universities
-* Favourite programmes
-* AI recommendations
-* Improved APS calculations
-
-## Version 3
-
-* NSFAS guidance
-* Bursary finder
-* Closing date reminders
-* Application tracker
-* Real-time university updates
-* Personalized dashboards
+* Base44
+* AI-assisted development
+* Responsive Web Design
+* Custom Domain (unimatchsa.co.za)
+* GoDaddy DNS Management
 
 ---
 
-# 🎯 Project Goal
+## 🚀 Key Features
 
-To become the number one university guidance platform for South African learners by providing reliable, easy-to-understand university information powered by AI.
+### APS Calculator
+
+Calculate your Admission Point Score instantly.
+
+### University Matching
+
+Discover universities that match your APS.
+
+### Qualification Explorer
+
+Browse qualifications offered by different universities.
+
+### Faculty Pages
+
+Explore faculties and their available programmes.
+
+### AI Assistant
+
+Receive guidance on university choices and qualifications.
+
+### Subject Scanner
+
+Scan or upload your results to assist with university matching.
+
+### Save Profile
+
+Save your profile and favourite universities for future reference.
 
 ---
 
-# 💡 Inspiration
+## 🎯 Mission
 
-UniMatch SA was created to simplify the university application journey for South African matric learners by bringing everything they need into one place.
+To make university discovery simple, accessible, and transparent for every South African learner.
 
 ---
 
-# 👨‍💻 Developer
+## 🌍 Vision
+
+To become South Africa's leading university discovery platform, helping learners explore universities, qualifications, bursaries, and career opportunities from a single trusted platform.
+
+---
+
+## 📈 Future Roadmap
+
+* Support for all 26 South African public universities
+* Bursary Finder
+* NSFAS Information Centre
+* TVET College Explorer
+* Scholarship Recommendations
+* AI Career Guidance
+* Student Accommodation Finder
+* Mobile App (Android & iOS)
+* Internship & Graduate Opportunities
+
+---
+
+## 👨‍💻 Founder
 
 **Silindokuhle Dayise**
 
-South African Software Developer
+Founder & Developer of UniMatch SA
 
 ---
 
-# 🤝 Contributing
+## 🌐 Website
 
-Suggestions and feedback are always welcome.
-
-If you have ideas that could improve UniMatch SA, feel free to open an issue or submit a pull request.
+https://unimatchsa.co.za
 
 ---
 
-# 📄 License
+## 📬 Feedback
 
-This project is licensed under the MIT License.
+Suggestions, bug reports, and feature requests are always welcome.
 
+Together, we can help South African students make informed decisions about their education and future.
+
+---
+
+## 📄 License
+
+This project is intended for educational and commercial development.
+
+© 2026 UniMatch SA. All rights reserved.
